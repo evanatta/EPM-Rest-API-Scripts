@@ -11,6 +11,7 @@ PowerShell and Python scripts for the Idira (CyberArk) Endpoint Privilege Manage
 ## Folders
 
 - `PowerShell examples` has one script for each API.
+  This includes scripts to create policies of many types (`Policies-09` and up), approve or reject temporary elevation, update a policy to remove deleted endpoints, search generated reports, get a report download URL, and delete videos.
 - `Python examples` has the same scripts in Python.
 - `Requested scripts` has scripts that people have asked for, in PowerShell and Python. `Delete-Duplicate-Endpoints` finds endpoints with the same name in a set, keeps the one seen most recently and deletes the rest. It lists what it would remove first and only deletes if you type DELETE. `Search-EPMEvents` searches the detailed events of a set by application (file name), user and/or computer name, in any combination with at least one of them, for a date range (default the last 30 days) and an optional event type such as `ElevationRequest`. It looks up the set by name, pages through every result and writes them to a CSV file.
 
